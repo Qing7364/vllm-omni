@@ -1,0 +1,29 @@
+tests/engine/test_ar_routed_experts_batch_admission.py
+  s_fe5c459a68e9be::t_5cd13a38531216 29,32-34,56-57,59,70,104
+  s_fe5c459a68e9be::t_770eaf0d257818 1-25,27-28,30-31,35-55,58,60-69,71-103,105
+  s_fe5c459a68e9be::t_0e2a18e7274f08 26
+docs/user_guide/routed_experts.md
+  s_fe5c459a68e9be::t_2985ceb531e5f0 77-81
+tests/e2e/offline_inference/test_ar_routed_experts.py
+  s_fe5c459a68e9be::t_0e2a18e7274f08 117-127,130-139,145-152,222,226,309
+  s_fe5c459a68e9be::t_3a48c3012cdc2e 317
+  s_fe5c459a68e9be::t_770eaf0d257818 116,153-154
+  s_fe5c459a68e9be::t_825a49a9799dc9 128-129
+  s_fe5c459a68e9be::t_0313610ca865f0 140-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "49f1751125ea1fb6dca2a657cff984bb96871fb1",
+  "prompts": {},
+  "sessions": {
+    "s_fe5c459a68e9be": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21125-7a24-76b2-b567-e50d92b60246",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qingpeng <qing.peng@zoom.us>"
+    }
+  }
+}

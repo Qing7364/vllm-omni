@@ -1,0 +1,1042 @@
+tests/diffusion/attention/test_block_selection.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-306
+docs/getting_started/installation/gpu/cuda.inc.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 29,34,40-41,44-45,48-53,181,194
+tests/engine/duplex/test_action_ledger.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-678
+tests/entrypoints/openai_api/test_video_api_utils.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 6,47-61,386,394,420
+vllm_omni/diffusion/layers/fused_qk_norm_rope.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 29-31,1442-1483,1494
+.buildkite/common/ci_source_file_dependencies.yml
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 480-489,658-665,985,994-998,1040,1053-1056,1076,1105-1108,1129,1147-1152,1813-1823,2022-2025,2144-2155
+  s_fe5c459a68e9be::t_4acc05006475f4 2156
+vllm_omni/engine/duplex/session/manager.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 26,34,58,73,81,103-118,165-171,221-223,264-266,268,275,351-352,756-760,766-771,811-813,1031-1032,1045-1140,1223-1251,1268-1269,1392
+vllm_omni/diffusion/models/hy_nomas/pipeline_hy_nomas.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 9-10,47-53,69,124-125,128,167-169,179,184-187,232,302-303,307,309,311-320,332,494-495,501-503,509-513,518-521,542,544,568-657,688,791-812,819,853-854,969,1042-1043,1055-1081,1088,1091-1093,1098,1105,1288
+tests/diffusion/attention/test_block_sparse.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-984
+tests/model_executor/models/nemotron_voicechat/duplex/test_function_projection.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 8,17,130-142,144,156-158,160-163,184-186,192,198,204-205,209
+tests/e2e/accuracy/qwen_image_21/setup_reference.sh
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 36-37
+tests/diffusion/models/minimax_h3/test_minimax_h3_turbo_matrix.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 112-114
+vllm_omni/entrypoints/openai/protocol/videos.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 607-622,630-639,648-698
+vllm_omni/engine/duplex/session/engine_session.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 43,62,272-286,1204-1215,1746,1756-1764,2223-2246,2251-2268,2294-2299
+vllm_omni/platforms/rocm/platform.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 117,120,125,141
+vllm_omni/diffusion/models/minimax_h3/dit_offload.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-103
+vllm_omni/diffusion/attention/block_selection/abstract.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-72
+.buildkite/amd/test-amd-nightly.yml
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 115-116,123,237-281,288,605-606,613,765-782,867,872-875,881-905,1882-1915,1985,1991,1997,1999
+docs/user_guide/quantization/bitsandbytes.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 15,34,45,52,64,68,82,89,93,105-108
+vllm_omni/outputs/__init__.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 114-118
+vllm_omni/diffusion/models/auk/fp8_linear.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 29,33-34
+vllm_omni/engine/stage_runtime.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 243,768,800,802-803,805,825-831,1042-1043,1520-1521,1527-1529
+vllm_omni/diffusion/models/minimax_h3/offload_manifest.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-79
+tests/diffusion/models/longcat_image/test_longcat_image_cache_dit.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-135
+tests/diffusion/layers/test_norm.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 5,8,948-1033
+tests/diffusion/attention/test_ulysses_overlap_npu.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-133
+vllm_omni/diffusion/models/cosmos3/multiview_vae.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 13,127
+recipes/LTX/LTX-2.5.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 79-86
+vllm_omni/diffusion/attention/block_selection/__init__.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-2
+tests/diffusion/attention/test_block_sparse_adapters.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-102
+tests/buildkite/test_upload_pipeline.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 300,637,644-657,661-662,667-668,671-677,680-694,697-698,762-763,767,770,786,1051-1068
+vllm_omni/experimental/ar_diffusion/kv_cache/segmented.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 12,179-188,190,198,210-252
+  s_fe5c459a68e9be::t_1da5b44b8fe7ec 253
+tests/diffusion/models/minimax_h3/test_streaming_decoder_residency.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 8,15,63-71,94-164
+vllm_omni/worker_v2/omni_ar_model_runner.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 46,158-173,186-189,412-420,471-474,491-498,537-538,546,562-565,873,875-880,916,1240,1265,1524,1570-1571,1597-1611
+  s_fe5c459a68e9be::t_78fd0beaf918d9 1612
+docs/design/feature/fa4_subblock_poc.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-303
+vllm_omni/diffusion/attention/backends/trtllm_calibration.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 95-96,100-102
+vllm_omni/engine/arg_utils.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 390,731
+docs/getting_started/installation/gpu/xpu.inc.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 26,29,36-37,118
+tests/dfx/perf/tests/test_hunyuan_image3_dit_sp4.json
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 33-35
+docs/cli/serve.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 112
+tests/core/sched/test_dtps_scheduler.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-921
+tests/diffusion/distributed/test_pipeline_parallel.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 36,832
+tests/engine/test_orchestrator_error_handling.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 28,592-594,1008-1013,1016,1044,1077-1085,1088,1130,1152-1154,1156-1157
+tests/worker_v2/test_omni_ar_model_runner.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 426,466-469,788-874
+  s_fe5c459a68e9be::t_69a9ad315e3028 875-876
+vllm_omni/diffusion/models/minimax_h3/denoise_loop.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 12-13,33,44,191-255,509
+.claude/skills/precheck-pr/references/examples-policy.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 8-10,14,17-18
+  s_fe5c459a68e9be::t_f7757a8a484301 19
+tests/e2e/features/comfyui/test_minimax_h3_control.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 123-124,218-219,317,633,774,785-890
+  s_fe5c459a68e9be::t_8c744baf9ff072 891-892
+vllm_omni/diffusion/offloader/distributed_layerwise_backend.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 89-110,1887-1888
+  s_fe5c459a68e9be::t_58d3f5cfcce57b 1889
+tools/pre_commit/check_forbidden_imports.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 68
+tests/diffusion/models/cosmos3/conftest.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 18-36
+tests/engine/duplex/test_session_runner.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 236-237,241-258,260-261,292-293,321-322,1490-1581
+  s_fe5c459a68e9be::t_67b51784f4e8d2 1582-1583
+vllm_omni/diffusion/models/hy_nomas/history_archive.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 113-118
+vllm_omni/engine/duplex/session/context.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 215-219,222,230
+tests/distributed/weight_sharing/test_shared_postload.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 172-174,290
+vllm_omni/config/endpoint_policy.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 11-12,23-27,31,33-34,44,54-61,106-120
+  s_fe5c459a68e9be::t_34e5400c814b48 121-122
+vllm_omni/diffusion/models/hy_nomas/decoder_fp8.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-81
+tests/engine/duplex/test_session_manager.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 18,45,68,842,856-925
+  s_fe5c459a68e9be::t_6283ff9a47a902 926-927
+vllm_omni/diffusion/model_loader/diffusers_loader.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 68,756,758-773,1222-1223,1226
+tests/engine/test_orchestrator_dit_load_lifecycle.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-258
+tests/e2e/accuracy/lingbot_world/runner.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 154-155,160
+vllm_omni/diffusion/models/hy_nomas/undo.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-66
+vllm_omni/diffusion/models/diffusers_adapter/pipeline_diffusers_adapter.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 25,255-263
+tests/diffusion/models/cosmos3/test_cosmos3_pipeline.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 3059
+vllm_omni/engine/stage_init_utils.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 98-108,986-987,1007,1713
+tests/diffusion/models/minimax_h3/test_minimax_h3_vae_fast_paths.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 193-194,201-208,210
+docs/design/feature/offloader/distributed_layerwise_offload.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 67-81
+vllm_omni/model_executor/models/hunyuan_image3/hunyuan_image3.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 77,103,1001-1025,1040-1043,1113-1117,1123,1155,1158,1160,1162,1167,1169,1171,1173,1175,1177,1257-1258,1263-1294,1444,1638-1640,1655-1660
+docs/design/feature/sequence_parallel.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 70-95
+vllm_omni/core/sched/omni_scheduler_mixin.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1307-1308,1343-1344
+tests/diffusion/models/minimax_h3/test_adaln_cache.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 382,389-390,477-478
+pyproject.toml
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 71,103,152,219
+tests/core/sched/test_omni_ar_scheduler_kv_transfer.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 9,22,66,177,207
+vllm_omni/engine/duplex/session/runner.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 148,452-466,521-523,532,963,979-980,1053-1055,1953-1955,2847-2850,3088-3094,3099
+tests/diffusion/models/minimax_h3/test_minimax_h3_vae_mxfp8.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-251
+tests/engine/duplex/test_response_judge.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 17,444-446
+tests/e2e/features/comfyui/test_minimax_h3_control_real_comfyui.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 21,161-189,198
+.buildkite/npu/test-npu-ready.yml
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 6,34,51,70,76,82,111,117,127,138,153,166-167,176-177,186,188,198-199,211,227-228,238-239,253-254,269,271
+tests/core/sched/test_omni_ar_scheduler_free_request_cleanup.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 246-305
+recipes/models/meituan-longcat/LongCat-Image-Edit.yaml
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 56
+tests/diffusion/attention/test_flash_attn.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 23,37-62,135-176,355,381,406
+vllm_omni/diffusion/models/minimax_h3/lora.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 71,80,404-406
+docs/serving/video_bodies_api.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-448
+vllm_omni/diffusion/models/minimax_h3/fasth3.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 132,141-142,144-147,151-152,155
+recipes/OpenBMB/MiniCPM-o-4_5.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 45
+vllm_omni/entrypoints/openai/api_server.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 96-97,140,172,180,216-223,565-578,2405-2415,2438,3242,3247-3271,3298-3300,3330-3421
+  s_fe5c459a68e9be::t_72fcce28b74f9c 3422-3427
+vllm_omni/experimental/ar_diffusion/runner.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 418-430
+tests/diffusion/models/flux3/test_flux3_transformer.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 701-705,708
+tests/entrypoints/openai_api/test_video_timeline.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-353
+tests/model_executor/stage_input_processors/test_ming_image.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-76
+vllm_omni/lora/capability.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 467,521
+tests/diffusion/distributed/test_ulysses_transport_selection.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 97-102,144-149,157-163
+  s_fe5c459a68e9be::t_e407fc4adc7d47 164-165
+docs/design/module/benchmarking.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 19
+tests/engine/duplex/test_process_engine.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 31,77-87,313-332
+  s_fe5c459a68e9be::t_147cd64f2cae74 333-334
+tests/diffusion/models/glm_image/test_glm_image_retrieve_timesteps.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 2,6-8
+vllm_omni/diffusion/models/video_depth_anything/pipeline_video_depth_anything.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 83-98,311-328,377,379
+vllm_omni/engine/duplex/events.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 41,124
+vllm_omni/experimental/ar_diffusion/kv_cache/noisy.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 978-979
+tests/diffusion/models/minimax_h3/test_minimax_h3_dlo_lifecycle.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 73
+vllm_omni/diffusion/models/hy_nomas/decoder.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 21,23,30,33,39,41,46,232,239-252,272-279,307,310-314,317,328,331,333,358-365,377,605,641-656,756-757,762-767,783-791,1159-1171
+  s_fe5c459a68e9be::t_0dfef7aa0b05ec 1172
+tests/dfx/perf/tests/test_hunyuan_image3_ar_tp2_dit_sp2.json
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 42-44
+tests/entrypoints/openai_api/test_api_server_guards.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 61,64,438,635-636,755-794,1127-1130,1133,1135,1229,1256-1269
+  s_fe5c459a68e9be::t_5a9354044739db 1270-1271
+apps/ComfyUI-vLLM-Omni/docs/minimax-h3-controlnet.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-372
+vllm_omni/engine/duplex/session/append_task.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 197,199-205,211-214,217
+vllm_omni/model_executor/stage_input_processors/glm_image.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 182-186
+tests/e2e/online_serving/test_cosyvoice3_tts_expansion.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 110-111,113-114,116-117,122-123,133-134,136-137,139-140,145-147,151-152
+vllm_omni/diffusion/models/glm_image/pipeline_glm_image.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 2
+vllm_omni/engine/stage_client.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 128-129
+docker/Dockerfile.npu.ci
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 4,10-13,34,45,58-60,65,79-102,106-109
+  s_fe5c459a68e9be::t_e664f2027e81a2 110
+vllm_omni/diffusion/models/cosmos3/pipeline_cosmos3.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 44
+vllm_omni/diffusion/graph.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 111-112,123
+vllm_omni/model_executor/duplex_sampling.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 24-27,40-55,133-134
+tests/diffusion/distributed/test_text_encoder_tp.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 21,25,51-78,334-388
+tests/engine/test_orchestrator_kv_sender_info.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 13,21,65-74,420,450,481-485,520,557
+tests/model_executor/stage_input_processors/test_glm_image.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 210,299-306,319
+vllm_omni/benchmarks/patch/patch.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 58-61,447-448,455-456,784-790,796-803
+  s_fe5c459a68e9be::t_71692b534b4fb4 804
+vllm_omni/entrypoints/duplex_omni.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 53,376,422-451
+  s_fe5c459a68e9be::t_47eae97beeb5af 452
+vllm_omni/diffusion/hooks/sequence_parallel.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 416,452-453,490-500,502-510
+tests/diffusion/test_denoise_graph.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 232,240-246
+vllm_omni/diffusion/models/cosmos3/transformer_cosmos3_edge.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 156-157
+vllm_omni/protocol/duplex/errors.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 55-63
+tests/diffusion/utils/test_chunked_mp4.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 6-7,17-22,244-332
+  s_fe5c459a68e9be::t_77070142b14423 333-334
+apps/ComfyUI-vLLM-Omni/web/main.js
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 58-59,81-83,165-182,263-266
+  s_fe5c459a68e9be::t_b9892b6787291a 267
+docs/getting_started/quickstart.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 15,21-22,25-26
+tests/engine/test_duplex_orchestrator.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 9,12,30,46,127,314,329-354,872-1021,1615,1640,2215
+tests/engine/test_wire_multimodal_output.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 110-126
+vllm_omni/diffusion/models/minimax_h3/pipeline_minimax_h3_decoder.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 15-16,32,62,87-96,100,105
+vllm_omni/engine/async_omni_engine.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 54-57,60-79
+  s_fe5c459a68e9be::t_69ca1913d66382 80
+tests/diffusion/models/minimax_h3/test_minimax_h3_vae_npu_ops.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-107
+tests/diffusion/models/helios/test_no_history_modulation.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-181
+vllm_omni/config/environment_variable_inventory.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 144,261-264
+tests/helpers/block_sparse.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-82
+vllm_omni/diffusion/models/abot_world/abot_world_transformer.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 47-48,51
+tests/worker_v2/test_omni_gpu_model_runner.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 9,1364-1749
+tests/diffusion/models/auk/test_auk_fp8_linear.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 26,71-79
+tests/diffusion/ar_diffusion/test_session.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 2,62-67,258-315,538-550
+  s_fe5c459a68e9be::t_af4bb966988b5d 551-552
+vllm_omni/diffusion/models/auk/pipeline_auk.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 271
+vllm_omni/platforms/npu/layers/moe/fused_moe.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-181
+.buildkite/common/ci_mirror_hardwares.yml
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 75-79,81,87,90-94,111,113-114,121,134-138,140,146,149-153,170,172-173,180,193-197,199,205,208-212,229,231-232,239,252-256,258,264,267-271,288,290-291,298,307-315,318-322,335,337-338,340,346,355-363,366-370,383,385-386,388,394,403-411,414-418,431,433-434,436,442,451-459,462-466,479,481-482,484,490
+tests/diffusion/models/minimax_h3/test_file_backed_offload.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-288
+vllm_omni/diffusion/models/helios/helios_transformer.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 570-572,574-580,582,595-619,621-623,625,653,657
+tests/config/test_omni_config.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1860
+tests/diffusion/attention/test_flash_attn_compile.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 311-343
+vllm_omni/engine/duplex/session/emitter.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 307-312
+recipes/Qwen/Qwen-Image-2.1-Turbo-RTX3090.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-88
+apps/ComfyUI-vLLM-Omni/comfyui_vllm_omni/utils/validators.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-3
+tests/diffusion/diffusion_kv/test_initialization.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 487
+tests/e2e/online_serving/test_omnivoice_expansion.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 67-68,191,220,251,451-487
+tests/engine/test_output_processor.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 404-438
+vllm_omni/quantization/mxfp8_config.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 178-181,188-191
+tests/engine/duplex/test_action_capture_session.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-1019
+.pre-commit-config.yaml
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 144
+docs/features/independent_stage_execution.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 21-25,64-87,130-131,138-139,143,146-147,155-157,159,185
+tests/diffusion/model_loader/test_diffusers_loader.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 35,1166-1218
+  s_fe5c459a68e9be::t_2efd00d8da4fcc 1219-1220
+tests/diffusion/models/hy_nomas/test_decoder_fp8.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-78
+tests/diffusion/models/hy_nomas/test_decoder_fp8_cuda.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-111
+tests/diffusion/models/cosmos3/test_cosmos3_transformer.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 18-23,1190-1191,1526-1527,1873-1927,2177,2334
+tests/diffusion/models/minimax_h3/test_minimax_h3_controlnet.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 53
+tests/entrypoints/test_bench_startup.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-63
+tests/entrypoints/test_serve.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 320-339
+vllm_omni/diffusion/models/hy_nomas/configuration_hy_nomas.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 6,9,12-13,33,38,49-51,53-55,58-67,77-83
+vllm_omni/experimental/ar_diffusion/session.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 2,183-194,235-247,285,431-432,497-521,540,565
+tests/diffusion/models/minimax_h3/test_minimax_h3_vae_fused_ops.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-219
+apps/ComfyUI-vLLM-Omni/comfyui_vllm_omni/utils/api_client.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 479-482,491-498
+vllm_omni/entrypoints/openai/video_api_utils.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 864,876,886,898,910,919-941,1143,1153
+tests/diffusion/ar_diffusion/test_noisy_kv.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 170-198
+vllm_omni/platforms/npu/layers/moe/__init__.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-2
+vllm_omni/diffusion/distributed/ulysses_transport.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 159
+vllm_omni/diffusion/models/depth_anything_3/__init__.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-24
+vllm_omni/entrypoints/openai/serving_speech.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 3146-3149
+tests/diffusion/distributed/test_autoencoder_kl_wan.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 76-78
+vllm_omni/diffusion/models/minimax_h3/encoder.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 36,48,526-527,974,1015-1025,1294-1298,1302-1304,1325-1327
+.claude/skills/precheck-pr/references/checklists.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 83,104,128,165
+recipes/Qwen/Qwen-Image-2.1.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 41-44
+vllm_omni/outputs/multimodal_accumulation.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 78-94,124
+vllm_omni/engine/duplex/session/model_channel.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 58,72,175-218,393-399,633-645,659-660,691-692,955-1002,1014-1025,2559-2561
+vllm_omni/diffusion/attention/selector.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 24,68,101-117,161,195-200,235,252-255,257-258
+recipes/NVIDIA/Nemotron-VoiceChat.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-116
+tests/worker_v2/test_staged_writes.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 16-51
+  s_fe5c459a68e9be::t_0f7c71d4cafc16 15
+vllm_omni/diffusion/models/magi2/pipeline_magi2.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 39,580-582,623-625,629-632,767,808-811
+tests/model_executor/stage_input_processors/test_joyai_vl_interaction.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 11,84-87,126-129,228-229,271-273
+tests/e2e/features/comfyui/test_comfyui_integration.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 51,287,654-657,1878,1886-1887
+vllm_omni/diffusion/attention/parallel/ulysses_ce_overlap.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 30,264-268,282-284
+vllm_omni/diffusion/models/hunyuan_image3/hunyuan_image3_transformer.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 889-890,1757,1923-1931,1933-1934,1940-1942
+apps/ComfyUI-vLLM-Omni/README.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 169,176,422-429,507
+README.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 19
+tests/engine/duplex/test_aura_silent_cause.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 347,416-417,428,473,531
+tests/diffusion/models/minimax_h3/test_minimax_h3_native_lora.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 44-47
+vllm_omni/diffusion/models/minimax_h3/fasth3_checkpoint.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 22,42,47,179,181-182,184,188-189
+examples/online_serving/streaming_video_generation/video-stream-view.html
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 3-6,10-18
+tests/diffusion/models/hy_nomas/test_reference_sampling.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-129
+tests/e2e/offline_inference/test_glm_image_autoround_w4a16_expansion.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 27,194
+tests/diffusion/attention/test_selector.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 108,137,172-348
+tests/diffusion/attention/test_parallel_attention_factory.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 41-44,58-60,69-85
+tests/diffusion/models/cosmos3_nano_sim_bimanual/test_sampling_history.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 14
+.github/PULL_REQUEST_TEMPLATE.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 45
+tests/entrypoints/openai_api/test_tts_adapter.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 24,362-371
+vllm_omni/diffusion/models/minimax_h3/pipeline_minimax_h3_image.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 58,295-302
+vllm_omni/platforms/npu/layers/moe/online_moe.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-74
+tests/diffusion/models/minimax_h3/test_minimax_h3_execution_modes.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 306-341
+docs/serving/realtime_duplex_api.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1221-1246
+docs/design/index.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 35
+tests/examples/test_streaming_video_camera.cjs
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-364
+tests/model_executor/stage_input_processors/test_mammoth_moda2.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 6,11,195,197-199
+docker/Dockerfile.npu
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 22
+tests/e2e/accuracy/lingbot_world/configs/rocm.json
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-44
+vllm_omni/config/omni_config.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 61,116-123,253,714,2239-2242,2270-2273,2301-2304
+tests/e2e/accuracy/qwen_image_21/contract.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 14
+vllm_omni/diffusion/distributed/autoencoders/wan_sdpa_alignment.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 27,32-36,85,95,121-123,128,130
+vllm_omni/diffusion/models/sam3d_body/sam_licensed/LICENSE
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-52
+vllm_omni/diffusion/attention/parallel/ulysses_overlap_npu.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-188
+vllm_omni/engine/duplex_orchestrator.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1011-1032
+docs/serving/README.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 100-101
+vllm_omni/entrypoints/openai/serving_chat.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 3450-3457
+tests/dfx/perf/tests/test_lingbot_video_vllm_omni.json
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 11-12
+tests/diffusion/distributed/test_autoencoder_kl_hunyuan.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 2,17-50
+  s_fe5c459a68e9be::t_06033489e66d6f 51-52
+vllm_omni/platforms/npu/platform.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 71-106,363,369,378
+vllm_omni/diffusion/models/minimax_h3/vae_mxfp8.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-229
+.claude/skills/precheck-pr/SKILL.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 3,71-76,79-84,139-166,185
+recipes/depth-anything/Depth-Anything-3-B300.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-249
+.gitignore
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 245
+docs/getting_started/installation/README.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 4,21-30
+  s_fe5c459a68e9be::t_474d291bd46b5e 31
+tests/entrypoints/openai_api/test_video_bodies.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-363
+tests/diffusion/diffusion_backend/test_diffusers_backend.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1052-1067
+recipes/Tencent/AuK-H100.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 171-173
+tests/engine/test_single_stage_mode.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 471-472,506-556
+  s_fe5c459a68e9be::t_550678aab94e6b 557
+docs/serving/video_depth_api.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 3-14,22-23,51-68,76-78,80,83-98,104-110,112-114,116-121,125-141,144-150,152,154-233,237,239-241,243-258
+vllm_omni/diffusion/attention/layer.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 44,56,442-459,559,623-624,648-684,1188-1189,1238-1258,1290-1291,1295-1299,1306,1308,1310,1312-1321,1323-1324,1326-1328,1386,1392-1397,1445-1460,1502-1515,1614-1616
+  s_fe5c459a68e9be::t_527703d0322eb3 1617
+tests/e2e/online_serving/test_minimax_h3_image.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 74-76
+vllm_omni/core/sched/omni_generation_scheduler.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 939-940,1077-1078,1210-1211
+tests/diffusion/distributed/test_sana_video_sp_numeric.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 15,67,277,294,311,328
+vllm_omni/diffusion/distributed/text_encoder_tp.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 19-25,69-71,87-95,98-100,120,125-144,155,169,172-179,181-182,184-185,190-193,197,199-203,214-217,229-234,245,251
+tests/engine/test_orchestrator_legacy_dit_load_poll.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-94
+vllm_omni/diffusion/utils/media_utils.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 9-10,12,24-26,492,496,512-526,580-701
+  s_fe5c459a68e9be::t_d5382bbe5ceebc 702-703
+tests/benchmarks/test_lingbot_world_ci.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 33,48-122,126-127
+vllm_omni/core/sched/omni_ar_scheduler.py
+  s_fe5c459a68e9be::t_612e5f41a67bf4 2152-2159
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 30,48,235-236,292-293,526-562,1442-1446,1511-1512,1768-1773,1780-1781,1903-1904,2124-2125,2134-2135,2176-2177,2897-2908,2993-2995
+docs/serving/videos_api.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 224-233
+docs/getting_started/installation/gpu.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 37,55
+recipes/facebook/SAM-3D-Body-B300.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-191
+recipes/MiniMaxAI/MiniMax-H3.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1544,1548-1551,1581-1582,1623-1624
+tests/engine/test_orchestrator_stage_input_bridge.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 8,18,34,47,161-167,169,192-194,211
+vllm_omni/diffusion/models/depth_anything_3/da3_model.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-832
+tests/e2e/online_serving/test_qwen3_tts_customvoice.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 28,33,98-107,283-303
+  s_fe5c459a68e9be::t_b3b90636fb4299 304-307
+tools/prepare_ci_telemetry.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 6-7,9,12,20-54,95-98
+tests/e2e/accuracy/minimax_h3/asset_download.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-58
+tests/e2e/offline_inference/test_wan22_autoround_w4a16_expansion.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 195,211,235-254
+  s_fe5c459a68e9be::t_32ce583d55ff3a 255-256
+tests/engine/test_stage_memory_lifecycle.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 14,97
+docs/contributing/ci/test_system_overview.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 3-12
+vllm_omni/entrypoints/openai/video/bodies/helpers.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-251
+vllm_omni/diffusion/models/minimax_h3/minimax_h3_blocks.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 35,437-438,491,496,498-516,803-804
+tests/e2e/offline_inference/test_krea2_expansion.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 57-96
+tests/model_executor/models/fish_speech/test_dac_channels_last.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 5-6,16-17,19,29-44,53-60
+docs/serving/openpi_api.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 80
+tests/model_executor/models/joyai_vl_interaction/test_duplex_plugin.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1566-1567,1606-1607
+examples/online_serving/streaming_video_generation/gradio_demo.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 3,28-29,101-103,121,129-130,139-142,149,169,191,206-211,237,245,261,263,270-271,290,297-330,384-421,437
+tests/diffusion/models/minimax_h3/test_minimax_h3_image.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 10,13,15-16,21,23,230-254
+  s_fe5c459a68e9be::t_d1c3e56ac28056 255-256
+examples/online_serving/streaming_video_generation/README.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 35,185-207
+  s_fe5c459a68e9be::t_c477b712aec968 208
+vllm_omni/diffusion/models/sam3d_body/sam_licensed/sam3d_body_model.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-814
+tests/diffusion/models/hy_nomas/test_ar.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 19,232-235,716-847
+  s_fe5c459a68e9be::t_c981cf3c251b0e 848-849
+vllm_omni/engine/__init__.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 180-185
+vllm_omni/diffusion/attention/parallel/ulysses.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 265-268
+docs/design/module/ar_runtime.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 64-70
+recipes/attention/minimax-h3-fa4-subblock.json
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-16
+tests/entrypoints/openai_api/test_image_server.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 874,1733-1763
+  s_fe5c459a68e9be::t_a3284ce44d1ae8 1764-1765
+recipes/README.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 71,80,82,148,178,180
+docs/design/feature/realtime_ar_diffusion.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 20-41,105-122,151-153
+vllm_omni/diffusion/models/sam3d_body/sam_licensed/transforms.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-103
+vllm_omni/diffusion/models/minimax_h3/file_backed_offload.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-291
+vllm_omni/worker_v2/model_states/precomputed_rope.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-104
+vllm_omni/entrypoints/openai/protocol/audio.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 125-127
+vllm_omni/diffusion/models/wan2_2/norm.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 49-50,53,57,59
+vllm_omni/diffusion/distributed/sp_plan.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 236-238,265
+vllm_omni/diffusion/models/sam3d_body/inputs.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-318
+tests/core/sched/test_omni_ar_scheduler_fast_decode.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 112-301
+tests/metrics/test_stat_logger.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 21-23,745
+tests/e2e/online_serving/test_glm_tts_expansion.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 93-99
+  s_fe5c459a68e9be::t_62d42710343f7f 92
+.buildkite/npu/bootstrap-upload-steps.yml
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 84
+tests/buildkite/test_qwen3_omni_source_dependencies.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 3,14,19-24,26-38,40-64,67-68
+vllm_omni/benchmarks/data_modules/mixed_omni_dataset.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-305
+tests/diffusion/models/taomate_h3/test_taomate_h3_text_encode.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 119
+tests/diffusion/test_diffusion_config_propagation.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 109-113,119-124
+  s_fe5c459a68e9be::t_1668d126759d08 125
+vllm_omni/diffusion/models/sam3d_body/sam_licensed/keypoints.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-43
+docs/user_guide/quantization/mxfp8.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 113-142
+vllm_omni/entrypoints/cli/serve.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 223-232,540-542,877-880
+vllm_omni/utils/mm_outputs.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 8,49,51-58,67-68
+  s_fe5c459a68e9be::t_d29ce662379b09 69
+docs/configuration/environment_variables.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 233,244
+docs/design/feature/omni_async_output_materialization.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 57-66
+tests/model_executor/models/ming_image/test_config_and_pipeline.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 29,222-245
+  s_fe5c459a68e9be::t_608a977f687ed4 246-247
+tests/worker_v2/test_omni_model_state.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1084-1105,1149-1187
+  s_fe5c459a68e9be::t_1e18a98ba19f38 1188-1189
+vllm_omni/diffusion/models/hunyuan_image3/layers/nvidia/autoencoder_blocks.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 2,21,40
+tests/model_executor/models/test_nemotron_voicechat_perception_window.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 4,9-13,30,117-121
+tests/diffusion/models/hy_nomas/test_hy_nomas.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 222-223,226,271-277,286,297-311,680
+examples/online_serving/dreamzero/README.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 35
+tests/e2e/online_serving/test_hunyuan_video_15_expansion.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 10-11,82,102
+vllm_omni/diffusion/distributed/autoencoders/autoencoder_kl_wan.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 66-67,274
+vllm_omni/config/model.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 161
+docs/user_guide/diffusion/attention_backends/dense_backends.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 52
+tests/helpers/stage_metadata.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-49
+vllm_omni/diffusion/models/depth_anything_3/checkpoints.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-62
+tests/diffusion/models/hunyuan_image3/test_hunyuan_image3_revision.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 3,27,50-54,56-60,75,82,86-95
+  s_fe5c459a68e9be::t_039503a9f1cfe1 96-97
+tests/diffusion/quantization/test_ascend_online_moe.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-154
+vllm_omni/config/stage_config.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 649-651,835-837,844-845,1003,1088,1714-1756,1806-1808
+vllm_omni/diffusion/attention/backends/abstract.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 10,12,19-99,115-122
+  s_fe5c459a68e9be::t_0f539cd5fa7d9b 123
+vllm_omni/diffusion/models/minimax_h3/qwen3vl_offload.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-66
+docs/getting_started/installation/npu/npu.inc.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 16,22,28,34,59,61-62,112,117,141,165,189
+tests/buildkite/test_cuda_dynamic_shards.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 154,269,418-504,1081-1083,1090-1091,1110-1111
+tests/utils/test_mm_outputs_partition.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-3,78-102
+  s_fe5c459a68e9be::t_877d8a4d9306bd 103-104
+tests/core/sched/test_omni_generation_scheduler_update_session.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 184-250
+vllm_omni/diffusion/attention/block_selection/subblock_topk.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-387
+recipes/JD/JoyAI-VL-Interaction-RTX-PRO-6000.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-106
+tests/diffusion/models/depth_anything_3/test_depth_anything_3.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-724
+"recipes/FastVideo/FastH3 RefOmni Single Card.md"
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 11,33,79-95
+  s_fe5c459a68e9be::t_2832554cb244a9 96
+tests/diffusion/models/minimax_h3/test_fasth3_checkpoint.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 953-984
+tests/diffusion/models/minimax_h3/test_minimax_h3_sparse_ulysses.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-377
+tests/e2e/online_serving/test_ltx25.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 52-55
+vllm_omni/diffusion/inline_stage_diffusion_client.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 214-245
+tests/buildkite/test_amd_pipeline.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 78-84,239-240,251,1510,1514,1526,1538,1542,1579-1580,1683-1701,5107-5136
+  s_fe5c459a68e9be::t_161dad586b2ab1 5137-5138
+vllm_omni/diffusion/models/depth_anything_3/pipeline_depth_anything_3.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-587
+.buildkite/common/scripts/pytest_file_timings.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 6-7,11-16,52-62,89-90,134-135,140-141,151-152
+recipes/FunAudioLLM/CosyVoice3-Ascend950PR.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-118
+tests/examples/test_streaming_video_camera.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-28
+tests/entrypoints/openai_api/test_serving_chat_multistage_generation.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 67-72,104-168
+  s_fe5c459a68e9be::t_006b3efed3e227 169-170
+.buildkite/npu/test-npu-nightly.yml
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 12,32,52,70,81,102,130,154,182,206,234,260,271,295,314,332,350,369,387,405,441,459,477,501,524,547,561,573,588,607,619,639,662
+vllm_omni/diffusion/models/sam3d_body/pipeline_sam3d_body.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-672
+vllm_omni/worker_v2/omni_sampler.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 37-38
+vllm_omni/diffusion/models/minimax_h3/ops/vae/__init__.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 3,7-10,15,17,19,22-24,197-206,234-333
+  s_fe5c459a68e9be::t_2e105da4adbef3 334-336
+requirements/common.txt
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 18
+vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 17,44,695-696,811,813,816-818,820,828,831-832,834,859-860,883,886-888,903,953,965,1623-1636
+  s_fe5c459a68e9be::t_63e5a1b95d042e 1637
+vllm_omni/engine/duplex/plugin.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 704-719
+examples/online_serving/text_to_speech/README.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 21,36
+vllm_omni/engine/duplex/commands.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 31,96,174
+vllm_omni/engine/omni_engine_base.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 72,211-219,320-330,334-347,506-508,510,513,516-520,522,551
+vllm_omni/entrypoints/openai/serving_video.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 144,634-640,645,652-656,717,757,839
+vllm_omni/diffusion/models/flux3/flux3_transformer.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 27,492-493,495,587,589
+vllm_omni/model_executor/models/ming_image/model.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 25,36-44
+vllm_omni/engine/dit_load_state.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-129
+vllm_omni/diffusion/models/hy_nomas/history_sampling.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-107
+tests/diffusion/models/minimax_h3/test_minimax_h3_fasth3.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 474,483-485,494-496,504,506
+vllm_omni/diffusion/models/sam3d_body/__init__.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-29
+tests/diffusion/models/minimax_h3/test_minimax_h3_contract.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 7,724-726,745-748,4350-4421
+tests/e2e/online_serving/test_minimax_h3_dlo_dp2_t2va.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 12,32,119
+docs/contributing/ci/ci_settings.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 156,167,636-641,649
+docs/design/fullduplex.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1474-1479
+vllm_omni/engine/duplex/messages.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 81-89,111-112
+docs/design/feature/quantization.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 120-129,179-185
+  s_fe5c459a68e9be::t_c097abadbfe53b 186
+tests/e2e/accuracy/lingbot_world/prepare.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 29,76-91,346-352,375,379,387-414
+tests/diffusion/models/minimax_h3/test_minimax_h3_offload.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 13-16,27-83,230,282
+tests/diffusion/test_diffusion_step_pipeline.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1597-1604
+vllm_omni/engine/stage_engine_core_proc.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 286-308
+vllm_omni/platforms/npu/layers/moe/expert_weight_quantization.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-46
+.buildkite/npu/scripts/build-npu-image.sh
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 11,16,46-47
+"apps/ComfyUI-vLLM-Omni/example_workflows/vLLM-Omni MiniMax-H3 Fun ControlNet Union.json"
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-2335
+tests/diffusion/attention/test_packed_qkv.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 37-48
+vllm_omni/worker_v2/model_states/omni_model_state.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 82-86,128,184-204,347-358,500-519,531-533,549-550
+tests/model_tests/diffusion/test_alignment.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 152-153
+tests/diffusion/layers/test_fused_qk_norm_rope_npu.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 6,19,59-81,193-250,253,281-306
+vllm_omni/diffusion/utils/hf_utils.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 97-99,106-109
+tests/diffusion/distributed/test_longcat_merged_row_tp_sp.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 15,90,109,147,152,161-162,164
+tests/diffusion/attention/test_attention_config.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 330-348,1639-1645
+  s_fe5c459a68e9be::t_d3eae6eb7cac4a 1646-1647
+tests/e2e/features/comfyui/test_timeline_guides.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 49
+tests/examples/test_streaming_video_client.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 7-8,10,18-97
+  s_fe5c459a68e9be::t_e1e68a3e12f651 98-99
+tests/diffusion/models/hy_nomas/test_history_sampling.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-189
+vllm_omni/diffusion/models/minimax_h3/vae.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 13,39,42-44,373,377,384,401-403,429,436-437,442-444,447-448,529,534,540,1434,1460
+tests/distributed/weight_sharing/conftest.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 4,12-35,52-53
+tests/engine/test_stage0_multimodal_cache.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 25,96
+tests/e2e/accuracy/lingbot_world/README.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 3,16-36
+  s_fe5c459a68e9be::t_4c04b6f087daa1 37
+vllm_omni/diffusion/data.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 347-354,462-480,1696-1707,1973-1978,2684-2757,2769-2770,2776,2784-2785,2790-2793,2798,2837-2838,2860,2973,3063
+vllm_omni/diffusion/registry.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 306-315
+tests/diffusion/models/magi2/test_pipeline_magi2.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 384-387
+.claude/skills/precheck-pr/references/code-quality.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 5-6,33,69,101,104,131,163,166
+vllm_omni/diffusion/models/sam3d_body/sam_licensed/NOTICE
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-84
+vllm_omni/diffusion/worker/diffusion_worker.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1143-1151
+.claude/skills/vllm-omni/SKILL.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 59
+vllm_omni/diffusion/attention/block_selection/registry.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-31
+tests/diffusion/models/flux3/test_flux3_pipeline.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 30-32,34-35,102-116
+  s_fe5c459a68e9be::t_49daaa1fbe4989 117-118
+vllm_omni/entrypoints/openai/video/generation/timeline.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-181
+vllm_omni/platforms/interface.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 66-74,162-201
+  s_fe5c459a68e9be::t_1100f51443f620 202
+docs/models/supported_models.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 93-94,104
+tests/diffusion/models/video_depth_anything/test_video_depth_anything.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 68,71,77,174-180,200,205
+tests/diffusion/models/cosmos3/test_cosmos3_sparse_ulysses.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-608
+vllm_omni/diffusion/stage_diffusion_proc.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 642-669
+docs/user_guide/diffusion_features.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 242
+tests/dfx/reliability/test_minicpmo_4_5_replica.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 26,88-90,92
+tests/diffusion/models/minimax_h3/test_minimax_h3_parallel.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 4-5,99-147
+  s_fe5c459a68e9be::t_81796ed3b69b82 148-149
+tests/worker/test_action_capture.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-55
+vllm_omni/engine/duplex/config.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 69-77,197-199,257,328-335,516-520,550-551,613-619,767-768,788,875-892
+vllm_omni/diffusion/models/sdxl/pipeline_sdxl.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 166
+docs/contributing/README.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 253
+vllm_omni/diffusion/models/schedulers/__init__.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 2
+vllm_omni/quantization/int8_config.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 21,178-179,184,255-263
+vllm_omni/diffusion/models/sam3d_body/checkpoints.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-54
+examples/online_serving/streaming_video_generation/streaming_video_client.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 550-659,664-672,840-845
+tests/core/sched/conftest.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-22
+vllm_omni/diffusion/models/sam3d_body/sam_licensed/mhr_params.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-193
+vllm_omni/model_executor/models/hunyuan_image3/_hunyuan_v1_vendored.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 436,483,539-546,551-552,574
+examples/online_serving/streaming_video_generation/video-stream-view.js
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 18-19,67,87-177,181,190,194,200,205,211,215,253,258,263,274,277,285,290-293,295,301,307-311,317,332,334,341-342
+tests/diffusion/attention/test_block_sparse_owner.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-89
+tests/diffusion/models/sdxl/test_sdxl_request_batch.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 7,27-46
+  s_fe5c459a68e9be::t_868662ea844f72 47-48
+tests/e2e/accuracy/ltx/test_ltx25_official_similarity.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 42-46,946,1073
+tests/entrypoints/openai_api/test_video_depth.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 23,37-44,46-54,56-57,66,71-72,74,101-104,116,124-128,134,143,152-205
+  s_fe5c459a68e9be::t_2c3a1f4107ec3a 206-207
+tests/diffusion/attention/test_block_sparse_parallel.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-50
+tests/diffusion/models/minimax_h3/test_minimax_h3_vae_mxfp8_npu.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-89
+tests/diffusion/diffusion_kv/test_paged_attention_adapter.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1378,1426,1452,1485
+tests/diffusion/models/sam3d_body/test_sam3d_body.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-959
+tests/e2e/online_serving/test_hy_nomas_expansion.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 4,19-21,32-37,43-44,46
+tests/engine/test_tracing.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 35,125,192,238,264,293,526-529,534-537
+recipes/Tencent/HunyuanImage-3.0-Instruct.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 49-75
+tests/diffusion/ar_diffusion/test_segmented_kv.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 94-143
+tests/engine/test_arg_utils.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 38,49-69
+  s_fe5c459a68e9be::t_c62b178b9ba63c 70-71
+recipes/GLM/GLM-Image-B200.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-99
+vllm_omni/diffusion/models/minimax_h3/pipeline_minimax_h3.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 7,16,233,762,1135-1138,1151-1167,1211-1218,1390-1395,1502-1509,1529,1534-1535,1550,1556-1557,1564-1568,1610-1612,1617-1698,1710,1741-1742,2091-2092,2362-2369,2935,2986,2990-2997,3179-3187,3780-3788,4189-4192,4737-4753,4759-4774
+vllm_omni/diffusion/layers/norm.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 52-53
+vllm_omni/worker_v2/omni_model_runner.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 8,134-138,210-218,221-268,1361-1366
+examples/online_serving/dreamzero/openpi_client.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 21
+tests/diffusion/offloader/test_distributed_layerwise_backend.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 3475-3559
+vllm_omni/diffusion/attention/backends/flash_attn.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 8,19,27,106-205,251-320,413-416,817-818,1302-1303,1308-1309,1351
+vllm_omni/engine/duplex/session/action_ledger.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-550
+vllm_omni/engine/stage_engine_core_client.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 21,485,487-488,498-501,503-505,507,509-510,516,524,531,540,547
+vllm_omni/model_executor/stage_input_processors/ming_image.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 31,35
+vllm_omni/entrypoints/cli/benchmark/cli_args.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 551,744-750
+vllm_omni/worker/action_capture.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-46
+tests/dfx/perf/tests/test_hunyuan_image3_prefix_caching.json
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 17,61,105
+vllm_omni/protocol/duplex/action_records.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-517
+.buildkite/cuda/test-ready.yml
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 31-33,38,62-64,66-72,74-88,90-96,150,153-167
+  s_fe5c459a68e9be::t_bd28b07e7ecac9 168
+vllm_omni/diffusion/models/minimax_h3/minimax_h3_transformer.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 182-208,873,875-878,1614-1619,1628-1644,1718-1719
+tests/diffusion/distributed/test_wan_attention_sdpa_alignment.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 253-267,281,285
+vllm_omni/diffusion/models/minimax_h3/ops/vae/qk_norm_rope.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 3,261-320
+docs/cli/README.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 49-56
+vllm_omni/core/sched/dtps_scheduler.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-288
+tests/engine/test_orchestrator.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 12,31,65,107,158,172-174,202,476,478,483-484,513-516,519,872-908,2104,2126,2604,2646,2700-2703,2755,3098-3101,3466,3670,3957,4460,4503,4563,4601,4638,4696,4729,4900,4965,5006,5027,5063,5099,5156,5161-5162,5212,5268,5459
+vllm_omni/diffusion/models/sana_wm/pipeline_sana_wm.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 21,662,743-744
+tests/diffusion/models/cosmos3/test_multiview_vae.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 5-6,64-67,73,147-192
+  s_fe5c459a68e9be::t_aedea95fde781d 193-194
+docs/getting_started/installation/gpu/rocm.inc.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 29-31,114-115,171-173
+vllm_omni/entrypoints/openai/serving_video_output_stream.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 39,50,170-185,373-456
+  s_fe5c459a68e9be::t_7cce419c32f5d3 457
+vllm_omni/engine/stage_pool.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 42,272,1996-2058
+  s_fe5c459a68e9be::t_a082037086d8a2 2059
+tests/engine/test_orchestrator_bridge_error_isolation.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 15-17,21,23,26-32,120-278
+  s_fe5c459a68e9be::t_ee8f41c72d1e83 279-282
+vllm_omni/diffusion/output_formatter.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 95-97
+vllm_omni/diffusion/models/hunyuan_image3/pipeline_hunyuan_image3.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 50,422-424,477-482
+vllm_omni/entrypoints/cli/__init__.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 14,18-23
+vllm_omni/engine/duplex/contracts.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 123-127
+vllm_omni/diffusion/model_metadata.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 47,55-56,93-94
+tests/entrypoints/openai_api/test_serving_speech.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1587-1602
+  s_fe5c459a68e9be::t_6a9f04e0724825 1586
+tests/engine/test_cfg_companion_lifecycle.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 22,114-117,305
+vllm_omni/engine/duplex_omni_engine.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 24-29,32,48,149-152,272-312
+  s_fe5c459a68e9be::t_653cac9a9227a2 313
+tests/engine/test_stage_engine_args.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 101
+tests/e2e/accuracy/minimax_h3/test_asset_download_retry.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-176
+vllm_omni/entrypoints/cli/benchmark/startup.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-149
+tests/diffusion/test_diffusion_output_formatter.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 510
+vllm_omni/diffusion/models/sam3d_body/backbone.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-257
+docs/design/feature/duplex_action_capture.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-244
+tests/entrypoints/openai_api/test_video_server.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 244,316,324-410,2631,2633,4706-4770
+  s_fe5c459a68e9be::t_5af09516da9cef 4771-4772
+docs/configuration/stage_configs.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 538
+vllm_omni/diffusion/models/sam3d_body/sam_licensed/__init__.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-9
+tests/e2e/accuracy/test_hy_nomas_sampling.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-286
+tests/e2e/features/comfyui/test_minimax_h3_control_workflow.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-168
+docker/Dockerfile.cuda
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 49
+vllm_omni/entrypoints/openai/image_api_utils.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 106,108-109,121-131
+docs/.nav.yml
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 19
+tests/diffusion/test_sampling_step.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 27
+docs/cli/bench/startup.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-15
+vllm_omni/diffusion/models/longcat_image/pipeline_longcat_image.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 2,26,610
+  s_fe5c459a68e9be::t_06a63c6c04c131 611
+benchmarks/diffusion/fa4_subblock.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-133
+tests/engine/test_async_omni_engine_stage_init.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 21,27,84-95,325,339,489,545-549,1110-1135,2991,3001-3024
+  s_fe5c459a68e9be::t_bc40fd471d7327 3025-3026
+tests/diffusion/distributed/test_cosmos3_pre_sharded.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 30
+tests/diffusion/models/minimax_h3/test_minimax_h3_lora.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 42-43,283-313
+  s_fe5c459a68e9be::t_b9c335dd3d40ae 314-315
+vllm_omni/diffusion/stage_diffusion_client.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 136,252-262,422-482
+  s_fe5c459a68e9be::t_eeac6ab94c3956 483
+docs/design/feature/attention_backend_selection.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 17-18,33-34,49-50,69-83
+  s_fe5c459a68e9be::t_d529dfc5d0ce76 84
+vllm_omni/entrypoints/openai/protocol/images.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 39,46-78,274-276
+tests/e2e/accuracy/minimax_h3/test_minimax_h3_i2va_ref2va_similarity.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 25,269,276,350,357,364
+vllm_omni/diffusion/models/minimax_h3/ops/README.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 23-25,36-47
+  s_fe5c459a68e9be::t_cdd5c449cc61dd 48
+vllm_omni/engine/orchestrator.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 68,99-100,501-505,514,526,537,582-588,884-885,1275-1282,1446-1578,1929-1936,2068,2120,3403-3405,3408,3413,3416,3461,3463,3546,3628-3630,3672,4007,4171,4190,4194,4383
+vllm_omni/diffusion/attention/parallel/factory.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 28,142-144,151-152
+vllm_omni/diffusion/attention/block_sparse.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 1-426
+recipes/Tencent/Hy-Nomas.md
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 10,157-195,287-289,294-343,421-458,490,508
+vllm_omni/entrypoints/openai/video/depth/helpers.py
+  s_fe5c459a68e9be::t_83b2dbe3b9c374 21,83-84,91-95,102-116,119,127,129,133-144
+AGENTS.md
+  s_fe5c459a68e9be::t_5f6a317ba46f26 5
+recipes/attention/fa4-subblock.json
+  s_fe5c459a68e9be::t_24b3b38d0fecff 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "688d79ff7d6f5b3ee8ac7d0b035ab73527650bb9",
+  "prompts": {},
+  "sessions": {
+    "s_fe5c459a68e9be": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21125-7a24-76b2-b567-e50d92b60246",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qingpeng <qing.peng@zoom.us>"
+    }
+  }
+}
